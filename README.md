@@ -2,7 +2,7 @@
 
 ### About Me
 
-I am a CSE postgraduate student at the Indian Institute of Science, Bangalore! My interest lies in web development, app development, and computer vision, and I have been working in these fields for quite some time. I ❤ contributing to Open Source.
+Recent Master of Technology graduate from the Indian Institute of Science (IISc), Bengaluru, with a deep specialization in distributed systems, concurrency, and formal verification. I am passionate about solving complex, foundational problems in software engineering to build reliable, scalable, and data-consistent applications. I ❤ contributing to Open Source.
 
 
 
