@@ -4,8 +4,12 @@
 
 Recent Master of Technology graduate from the Indian Institute of Science (IISc), Bengaluru, with a deep specialization in distributed systems, concurrency, and formal verification. I am passionate about solving complex, foundational problems in software engineering to build reliable, scalable, and data-consistent applications.
 
+Research
 
+Task-level conflict serializability in Spring Boot applications
+M.Tech thesis, IISc, advised by Prof. K. V. Raghavan
 
+An analysis framework, built on Java PathFinder, that automatically detects task-level conflict serializability violations in Spring Boot applications. Run on open-source applications, it found anomalies such as lost updates and write skew.
 
 [![Anurag's github stats](https://github-stats-extended.vercel.app/api?username=sreechand2002&show_icons=true)]()
 
