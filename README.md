@@ -7,10 +7,10 @@ Recent Master of Technology graduate from the Indian Institute of Science (IISc)
 
 
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=sreechand2002&show_icons=true)]()
+[![Anurag's github stats](github-stats-extended.vercel.app/api?username=sreechand2002&show_icons=true)]()
 
 ### Most used language
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sreechand2002&langs_count=8)]()
+[![Top Langs](github-stats-extended.vercel.app/api/top-langs/?username=sreechand2002&langs_count=8)]()
 
 <!--
 **sreechand2002/sreechand2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
