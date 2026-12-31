@@ -2,7 +2,7 @@
 
 ### About Me
 
-Recent Master of Technology graduate from the Indian Institute of Science (IISc), Bengaluru, with a deep specialization in distributed systems, concurrency, and formal verification. I am passionate about solving complex, foundational problems in software engineering to build reliable, scalable, and data-consistent applications.
+I'm a software engineer at Wells Fargo in Bengaluru, where I build AI agents and developer tools. I have an M.Tech in Computer Science and Engineering from the Indian Institute of Science (IISc), with a deep specialization in distributed systems, concurrency, and formal verification. I am passionate about solving complex, foundational problems in software engineering to build reliable, scalable, and data-consistent applications.
 
 ## Research
  
